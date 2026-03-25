@@ -149,4 +149,4 @@ Toda lógica de negócio foi revisada manualmente para garantir corretude financ
 
 ## Link do PR
 
-> _Adicione aqui o link do PR após abrir no GitHub._
+https://github.com/willebabi/cakto-mini-split-engine/pull/1
